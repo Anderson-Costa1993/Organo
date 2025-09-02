@@ -1,0 +1,35 @@
+/* src/componentes/Rodape/index.js */
+
+.footer {
+  background: #6278F7;
+  color: #FFF;
+  padding: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.footer ul li {
+  display: inline-block;
+  margin-right: 32px;
+  list-style: none;
+}
+
+.footer ul li:last-child {
+  margin-right: 0;
+}
+
+.footer ul li a img {
+  color: beige;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  z-index: 0;
+}

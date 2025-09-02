@@ -1,0 +1,50 @@
+.colaborador {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  margin: 1em;
+}
+
+.colaborador .cabecalho {
+  background-color: #f0f0f0;
+  border-radius: 10px 10px 0 0;
+  box-shadow: 5px 5px 15px rgb(0, 0, 0.8);
+  height: 140px;
+}
+
+.colaborador .cabecalho img {
+  width: 60%;
+  border-radius: 100px;
+  bottom: -50px;
+  position: relative;
+}
+
+.colaborador .rodape {
+  background-color: #ffff;
+  box-shadow: 5px 5px 15px rgb(0, 0, 0.8);
+  border-radius: 0px 0px 10px 10px;
+  padding-top: 7em;
+}
+
+.colaborador .rodape h4 {
+  color: #6278f7;
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  padding: 0;
+  margin: 0;
+  border-radius: 10px 10px 0px 0px;
+  line-height: 1.5;
+
+}
+
+.colaborador .rodape h5 {
+  font-size: 18px;
+  line-height: 22px;
+  color: #212121;
+  padding: 0 16px;
+  margin: 0;
+  margin-bottom: 2em;
+}
+

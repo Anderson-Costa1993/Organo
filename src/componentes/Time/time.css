@@ -1,0 +1,21 @@
+
+.time {
+  text-align: center;
+  padding: 1em 2em;
+}
+
+.time h3 {
+  font-size: 32px;
+  border-bottom: 4px solid;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.time .colaboradores {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  width: 100%;
+  display: flex;
+}
